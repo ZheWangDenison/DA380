@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "DA380: Sequential Analysis and Applications\n\n\nReal-world, application-first course for DA students.\n\n\n\n\n\n\n\n\nTip\n\n\n\nWhat you’ll learn - Why and when to use sequential methods - Hands-on labs: clinical trials, A/B testing, quality control, reliability - Communicating decisions from streaming data\n\n\n\nQuick Links\n\nSyllabus: course policies and grading\nSchedule: weekly topics\nLabs: start with Lab 01 — SPRT\n\n\n\nGetting Started\n\nInstall Quarto.\nInstall R and/or Python.\nClone/download this template, then run:\n\nquarto preview\nThis site uses a lightweight Bootstrap theme and ships with two starter labs."
+  },
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Application-driven introduction to sequential analysis. Minimal theory, maximal computation."
+  },
+  {
+    "objectID": "syllabus.html#course-overview",
+    "href": "syllabus.html#course-overview",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Application-driven introduction to sequential analysis. Minimal theory, maximal computation."
+  },
+  {
+    "objectID": "syllabus.html#logistics",
+    "href": "syllabus.html#logistics",
+    "title": "Syllabus",
+    "section": "Logistics",
+    "text": "Logistics\n\nInstructor: Your Name (you@example.edu)\nMeetings: T/Th 10:00–11:15 · TBD\nOffice Hours: W 2–4pm or by appt"
+  },
+  {
+    "objectID": "syllabus.html#materials",
+    "href": "syllabus.html#materials",
+    "title": "Syllabus",
+    "section": "Materials",
+    "text": "Materials\n\nPrimary Text: Sequential Analysis and Applications: Real-World Examples with Data Analysis (Mukhopadhyay, Datta & Chattopadhyay, eds.).\nSoftware: R (tidyverse), Python (numpy, matplotlib, scipy), Quarto."
+  },
+  {
+    "objectID": "syllabus.html#grading",
+    "href": "syllabus.html#grading",
+    "title": "Syllabus",
+    "section": "Grading",
+    "text": "Grading\n\nWeekly labs: 40%\n\nMidterm case study: 20%\n\nFinal project: 30%\n\nParticipation/presentations: 10%"
+  },
+  {
+    "objectID": "syllabus.html#academic-integrity",
+    "href": "syllabus.html#academic-integrity",
+    "title": "Syllabus",
+    "section": "Academic Integrity",
+    "text": "Academic Integrity\nBe transparent about tool use. Include session info and random seeds in labs."
+  }
+]

@@ -1,0 +1,38 @@
+
+project:
+  type: website
+  Output-dir: docs
+
+website:
+  title: "Applied Sequential Analysis (Data Science)"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: schedule.qmd
+        text: Schedule
+      - text: Labs
+        menu:
+          - href: labs/lab01-sprt.qmd
+            text: Lab 01 — SPRT Intro
+          - href: labs/lab02-interim.qmd
+            text: Lab 02 — Interim Analyses
+      - href: resources.qmd
+        text: Resources
+  page-footer:
+    center: |
+      © {{< meta year >}} · Applied Sequential Analysis · Built with Quarto
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: show
+    number-sections: false
+    anchor-sections: true
+    css: styles.css
+
+metadata-files:
+  - _course.yml

@@ -1,0 +1,15 @@
+
+---
+title: "Resources"
+---
+
+### Software
+- **R:** tidyverse, qcc, gsDesign, confseq
+- **Python:** numpy, scipy, matplotlib, statsmodels
+
+### Gentle reading
+- NIST Engineering Statistics Handbook (CUSUM, QC)
+- Blog posts on peeking & A/B testing
+- Confidence sequences overview (anytime-valid inference)
+
+> Tip: Add direct links relevant to your chosen chapters.

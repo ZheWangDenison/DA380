@@ -1,0 +1,25 @@
+
+---
+title: "Syllabus"
+---
+
+## Course Overview
+Application-driven introduction to sequential analysis. Minimal theory, maximal computation.
+
+## Logistics
+- **Instructor:** {{< meta instructor >}} ({{< meta email >}})
+- **Meetings:** {{< meta meeting-times >}} · {{< meta location >}}
+- **Office Hours:** {{< meta office-hours >}}
+
+## Materials
+- **Primary Text:** *Sequential Analysis and Applications: Real-World Examples with Data Analysis* (Mukhopadhyay, Datta & Chattopadhyay, eds.).
+- **Software:** R (tidyverse), Python (numpy, matplotlib, scipy), Quarto.
+
+## Grading
+- Weekly labs: 40%  
+- Midterm case study: 20%  
+- Final project: 30%  
+- Participation/presentations: 10%
+
+## Academic Integrity
+Be transparent about tool use. Include session info and random seeds in labs.

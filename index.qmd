@@ -1,0 +1,36 @@
+---
+title: "Welcome"
+page-layout: article
+---
+
+::: hero
+<h1> DA380: Sequential Analysis and Applications</h1>
+
+<p class="lead">
+
+Real-world, application-first course for DA students.
+
+</p>
+:::
+
+::: callout-tip
+**What you'll learn** - Why and when to use sequential methods - Hands-on labs: clinical trials, A/B testing, quality control, reliability - Communicating decisions from streaming data
+:::
+
+### Quick Links
+
+-   **Syllabus:** [course policies and grading](syllabus.qmd)
+-   **Schedule:** [weekly topics](schedule.qmd)
+-   **Labs:** [start with Lab 01 — SPRT](labs/lab01-sprt.qmd)
+
+### Getting Started
+
+1.  Install [Quarto](https://quarto.org/docs/get-started/).
+2.  Install R and/or Python.
+3.  Clone/download this template, then run:
+
+``` bash
+quarto preview
+```
+
+This site uses a lightweight Bootstrap theme and ships with two starter labs.

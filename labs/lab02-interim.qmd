@@ -1,0 +1,16 @@
+
+---
+title: "Lab 02 — Interim Analyses (Clinical)"
+format:
+  html:
+    toc: true
+---
+
+**Goal:** Simulate a group sequential trial with interim looks (e.g., Pocock vs O'Brien–Fleming).
+
+- Generate data under a mean difference \(\Delta\).
+- Apply interim boundaries at K looks.
+- Report Type I error, power, and average sample size.
+- Visualize stopping probabilities at each look.
+
+> Instructor: you may prefer R (`gsDesign`) or roll your own simulation for transparency.

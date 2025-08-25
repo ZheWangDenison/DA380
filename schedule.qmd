@@ -1,0 +1,21 @@
+
+---
+title: "Schedule"
+---
+
+| Week | Topic | Readings | Deliverables |
+|---:|---|---|---|
+| 1 | Why Sequential? Motivations & demos | Preface & Intro (ed. volume) | Lab 01 |
+| 2 | Light foundations; evidence over time | Skim preliminaries | — |
+| 3 | SPRT in practice | Bernoulli/Normal case studies | Lab 02 scaffold |
+| 4 | Clinical trials & interim looks | Biomedical chapter | Lab: interim analyses |
+| 5 | Quality control & CUSUM | Industrial chapter + NIST | QC mini-report |
+| 6 | Reliability & life testing | Reliability chapter | Life-test sim |
+| 7 | Bayesian sequential updates | Bayesian chapter | Posterior lab |
+| 8 | Sequential estimation | Estimation chapter | CI coverage study |
+| 9 | Change detection | Change-point chapter | Time-series anomaly |
+|10 | Finance & economics | Finance chapter | Risk monitor lab |
+|11 | Adaptive/multi-arm | Adaptive design chapter | Bandit sim |
+|12 | Emerging applications | Selected later chapters | Mini-case |
+|13 | Project work | — | Draft report |
+|14 | Presentations & wrap | — | Final project |

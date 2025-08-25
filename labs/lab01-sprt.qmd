@@ -1,0 +1,27 @@
+
+---
+title: "Lab 01 — SPRT Intro (Bernoulli)"
+format:
+  html:
+    toc: true
+---
+
+**Goal:** Compare fixed-n testing vs. sequential testing via the SPRT for a coin with
+\(H_0: p=0.5\) vs. \(H_1: p=0.7\). Use both R and/or Python.
+
+## Tasks
+1. Simulate one run and plot the running log-likelihood ratio with thresholds.
+2. Repeat 1000 runs; report average sample size and error/power.
+3. Experiment with different \(p_1\) (e.g., 0.6 vs 0.7).
+
+### R starter
+```r
+source("labs/r/sprt_r.R")
+demo <- sprt_single(p_true = 0.7, seed = 42)
+demo$decision; demo$n
+```
+
+### Python starter
+```python
+# in terminal: python labs/py/sprt_py.py --demo
+```
